@@ -13,6 +13,24 @@ Wrapper library.
 
 The library is fully type-hinted.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Supported Devices](#supported-devices)
+  - [Instruments](#instruments)
+- [Setup](#setup)
+  - [Linux GPIB:](#linux-gpib)
+  - [Linux GPIB Python module:](#linux-gpib-python-module)
+  - [async_gpib Python module](#async_gpib-python-module)
+- [Usage](#usage)
+- [Support for Multiple Devices](#support-for-multiple-devices)
+- [Versioning](#versioning)
+- [Documentation](#documentation)
+- [Authors](#authors)
+- [License](#license)
+
+<!-- END doctoc -->
+
 ## Supported Devices
 
 ### Instruments
