@@ -5,8 +5,8 @@
 | Name                        |    Stmts |     Miss |   Branch |   BrPart |    Cover |   Missing |
 |---------------------------- | -------: | -------: | -------: | -------: | -------: | --------: |
 | async\_gpib/\_\_init\_\_.py |        3 |        0 |        0 |        0 |     100% |           |
-| async\_gpib/async\_gpib.py  |      162 |        0 |       26 |        0 |     100% |           |
-| **TOTAL**                   |  **165** |    **0** |   **26** |    **0** | **100%** |           |
+| async\_gpib/async\_gpib.py  |      169 |        0 |       26 |        0 |     100% |           |
+| **TOTAL**                   |  **172** |    **0** |   **26** |    **0** | **100%** |           |
 
 
 ## Setup coverage badge
