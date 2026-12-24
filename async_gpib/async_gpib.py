@@ -313,7 +313,8 @@ class AsyncGpib:  # pylint: disable=too-many-public-methods, too-many-instance-a
         ConnectionError
             If not connected
         """
-        return await self.__wrapper(self.__get_device()[0].config, option, value)
+        result: int = await self.__wrapper(self.__get_device()[0].config, option, value)
+        return result
 
     async def interface_clear(self) -> None:
         """
@@ -429,7 +430,8 @@ class AsyncGpib:  # pylint: disable=too-many-public-methods, too-many-instance-a
         ConnectionError
             If not connected
         """
-        return await self.__wrapper(self.__get_device()[0].lines)
+        result: int = await self.__wrapper(self.__get_device()[0].lines)
+        return result
 
     async def ask(self, option: int) -> int:
         """
@@ -452,7 +454,8 @@ class AsyncGpib:  # pylint: disable=too-many-public-methods, too-many-instance-a
         ConnectionError
             If not connected
         """
-        return await self.__wrapper(self.__get_device()[0].ask, option)
+        result: int = await self.__wrapper(self.__get_device()[0].ask, option)
+        return result
 
     async def clear(self) -> None:
         """
@@ -511,7 +514,8 @@ class AsyncGpib:  # pylint: disable=too-many-public-methods, too-many-instance-a
         ConnectionError
             If not connected
         """
-        return await self.__wrapper(self.__get_device()[0].serial_poll)
+        result: int = await self.__wrapper(self.__get_device()[0].serial_poll)
+        return result
 
     async def trigger(self) -> None:
         """
@@ -560,7 +564,8 @@ class AsyncGpib:  # pylint: disable=too-many-public-methods, too-many-instance-a
         ConnectionError
             If not connected
         """
-        return await self.__wrapper(self.__get_device()[0].ibloc)
+        result: int = await self.__wrapper(self.__get_device()[0].ibloc)
+        return result
 
     async def ibsta(self) -> int:
         """
@@ -578,7 +583,8 @@ class AsyncGpib:  # pylint: disable=too-many-public-methods, too-many-instance-a
         ConnectionError
             If not connected
         """
-        return await self.__wrapper(self.__get_device()[0].ibsta)
+        result: int = await self.__wrapper(self.__get_device()[0].ibsta)
+        return result
 
     async def ibcnt(self) -> int:
         """
@@ -596,7 +602,8 @@ class AsyncGpib:  # pylint: disable=too-many-public-methods, too-many-instance-a
         ConnectionError
             If not connected
         """
-        return await self.__wrapper(self.__get_device()[0].ibcnt)
+        result: int = await self.__wrapper(self.__get_device()[0].ibcnt)
+        return result
 
     async def timeout(self, value: float | None) -> int:
         """
